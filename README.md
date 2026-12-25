@@ -1,6 +1,6 @@
 # Hi, I'm Adarsh Prajapati 👋
 
-### Aspiring MERN Stack Developer | Backend-Focused 🚀
+### Aspiring MERN Stack Developer | Backend-Focused 
 
 💡 Building real-world projects using MongoDB, Express, React & Node.js
 
